@@ -12,8 +12,8 @@
 [de] 拉取 286 个
 [fr] 拉取 233 个
 [dedup] 去重后 2900 个
-[check] 可用 2243/2900
-[lines] 同频道保留最快3条 -> 2243 条
-[trend] vs 2026-12-02: 新增 19 条, 失效 17 条
+[check] 可用 2249/2900
+[lines] 同频道保留最快3条 -> 2249 条
+[trend] vs 2026-12-03: 新增 11 条, 失效 5 条
 
 EPG: http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}

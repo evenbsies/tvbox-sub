@@ -11,18 +11,18 @@
   },
   {
    "key": "caiji_1",
-   "name": "ikun资源",
+   "name": "百花资源",
    "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "api": "https://bhziyuan.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
    "key": "caiji_2",
-   "name": "百花资源",
+   "name": "ikun资源",
    "type": 1,
-   "api": "https://bhziyuan.com/api.php/provide/vod/",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1

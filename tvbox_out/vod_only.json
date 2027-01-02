@@ -209,6 +209,15 @@
   },
   {
    "key": "caiji_23",
+   "name": "U酷资源",
+   "type": 1,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "caiji_24",
    "name": "最大资源",
    "type": 1,
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
@@ -217,7 +226,7 @@
    "filterable": 1
   },
   {
-   "key": "caiji_24",
+   "key": "caiji_25",
    "name": "鸭鸭资源",
    "type": 1,
    "api": "https://cj.yayazy.net/api.php/provide/vod/",
